@@ -1608,8 +1608,17 @@ missing = total - sum(arr)
 
 print(missing)
 
+# Given an integer n, print a square pattern of size n. The pattern consists of 1's on the borders and 0's in the inner part. The input n represents the dimension of the square matrix (n x n).
 
+n = int(input())
 
+for i in range(n):
+    for j in range(n):
+        if i == 0 or i == n - 1 or j == 0 or j == n - 1:
+            print(1, end=" ")
+        else:
+            print(0, end=" ")
+    print()
 
 
 
